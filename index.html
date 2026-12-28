@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sourav Oza, AI engineer and video editor</title>
+<meta name="description" content="Sourav Oza: AI engineer and Python developer in Surat, and video editor (SRV).">
+<meta property="og:title" content="Sourav Oza, AI engineer and video editor">
+<meta property="og:description" content="AI and Python projects, research and video editing work.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d4ed8'/><text x='16' y='22' font-size='15' text-anchor='middle' fill='white' font-family='sans-serif'>SO</text></svg>">
+<meta name="claude:search" content="Portfolio of Sourav Oza, an AI engineer and video editor (SRV). Two separate views, AI and IT or video editing, each with its own 3D model, skill definitions and work, plus contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fa;--card:#fff;--ink:#0c1a2b;--soft:#465770;--a:#09688f;--line:#d5dfeb;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.v{--a:#a34a0b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1726;--card:#112338;--ink:#eef4fb;--soft:#a9bbd1;--line:#213a57;color-scheme:dark}:root:not([data-theme=light]) body{--a:#55c7f3}:root:not([data-theme=light]) .v{--a:#ffad55}}
+:root[data-theme=dark]{--bg:#0a1726;--card:#112338;--ink:#eef4fb;--soft:#a9bbd1;--line:#213a57;color-scheme:dark}
+:root[data-theme=dark] body{--a:#55c7f3}:root[data-theme=dark] .v{--a:#ffad55}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:72px 0 24px}
+h3{font-size:1.12rem;margin-bottom:8px}
+p,li{color:var(--soft)}
+a{color:var(--a);font-weight:600}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+header b{font-family:Sora,sans-serif}
+button{font:600 16px "Source Sans 3",sans-serif;padding:9px 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--bg)}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;min-height:540px}
+.hero p{font-size:1.2rem;margin:18px 0}
+.links a{margin-right:18px}
+canvas{width:100%;height:470px;touch-action:pan-y;cursor:grab}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;perspective:1100px}
+.c{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--a);border-radius:12px;padding:22px;transform-style:preserve-3d;box-shadow:0 14px 28px -18px #0007;transition:transform .15s}
+.c h3{transform:translateZ(30px)}.c p{transform:translateZ(14px)}
+.c small{display:block;margin-top:12px;color:var(--a);font-weight:600}
+ul{padding-left:20px}
+footer{margin-top:80px;padding:40px 0;border-top:1px solid var(--line)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--soft);text-decoration:none;font-size:16px}nav a:hover{color:var(--a)}
+.s{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;padding:64px 0;border-top:1px solid var(--line)}
+.s h2{margin:0;font-size:1.6rem}.s p+p{margin-top:12px}
+.s .grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.s .c{background:none;border:0;border-top:2px solid var(--line);border-radius:0;box-shadow:none;padding:16px 0 0}
+.rows .grid{display:block}.rows .c{display:grid;grid-template-columns:1fr 1.6fr;gap:4px 24px;padding:18px 0}.rows .c small{grid-column:1;grid-row:2;margin:0}.rows .c h3{grid-column:1}.rows .c p{grid-column:2;grid-row:1/span 2}
+.btn{display:inline-block;padding:11px 22px;margin:0 10px 10px 0;border-radius:8px;border:1px solid var(--a);text-decoration:none}
+.btn.p{background:var(--a);color:var(--bg)}
+.hero p.links a{margin-right:10px}
+li{margin-bottom:8px}
+@media(max-width:760px){.s{grid-template-columns:1fr;gap:20px;padding:44px 0}.rows .c{display:block}}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr}canvas{height:320px}}
+:root{--bg:#fff;--card:#f5f7fb;--ink:#0f172a;--soft:#475569;--a:#1d4ed8;--line:#e2e8f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1120;--card:#131c2e;--ink:#f1f5f9;--soft:#a7b4c8;--a:#7aa2ff;--line:#243049;color-scheme:dark}:root:not([data-theme=light]) body{--a:#7aa2ff}}
+:root[data-theme=dark]{--bg:#0b1120;--card:#131c2e;--ink:#f1f5f9;--soft:#a7b4c8;--a:#7aa2ff;--line:#243049;color-scheme:dark}:root[data-theme=dark] body{--a:#7aa2ff}
+main#video{--bg:#111215;--card:#1b1d22;--ink:#f5f3ee;--soft:#bab7af;--a:#f2a93b;--line:#32353c;background:var(--bg);color:var(--ink);color-scheme:dark;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);border:0!important;padding-bottom:24px}
+body{overflow-x:hidden}
+h1{font-size:clamp(2.2rem,5vw,3.7rem)}
+nav{align-items:center}
+.btn{font-size:16px;transition:filter .15s}.btn:hover{filter:brightness(1.12)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 28px;margin-bottom:40px;background:var(--card);border-radius:12px}
+.facts b{display:block;font:600 17px/1.35 Sora,sans-serif;margin-bottom:4px}.facts span{color:var(--soft);font-size:15px}
+#skills .c,#services .c,#editing .c,#projects .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.c small span{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:1px 8px;margin:0 6px 6px 0;font-size:14px;color:var(--soft)}
+#awards ul{columns:2 260px;gap:40px}#awards li{break-inside:avoid}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr;padding:20px}header nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;white-space:nowrap;gap:18px}}
+nav a.on{color:var(--a);text-decoration:underline;text-underline-offset:6px}
+.photo{width:160px;height:160px;object-fit:cover;border-radius:12px;float:right;margin:0 0 16px 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filters button{padding:5px 14px;font-size:15px}
+.form{display:grid;gap:10px;max-width:520px;margin:24px 0}.form input,.form textarea,.form select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
+.form button{justify-self:start}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9}
+@media print{header,canvas,#top,.form,.filters{display:none!important}}
+@media(max-width:760px){header .w{row-gap:6px;padding-top:8px;padding-bottom:8px}#theme{order:-1;margin-left:auto;padding:4px 10px;font-size:14px}header b{order:-2}header nav{order:1;width:100%;padding:4px 0}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>Sourav Oza</b><nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="btn p" style="margin:0;padding:4px 14px;color:var(--bg)" href="#video">Video editing</a><a href="#contact">Contact</a></nav><button id="theme" type="button">Light / dark</button></div></header>
+
+<main class="w" id="ai">
+<div class="hero"><div><h1>AI engineer and Python developer</h1><p>I’m Sourav Oza, AI Engineer at AtomSource Motion in Surat. I work with Python, LLMs and automation.</p><p class="links"><a class="btn p" href="#projects">View my projects</a><a class="btn" href="#contact">Contact me</a></p></div><canvas id="chip" role="img" aria-label="3D model of an AI processor. Drag to turn it."></canvas></div>
+<div class="facts"><div><b>AI Engineer</b><span>AtomSource Motion, Surat</span></div><div><b>M.Sc. in AI</b><span>Auro University, in progress</span></div><div><b>Hackathon winner</b><span>IBM National Hackathon, 2026</span></div><div><b>Published author</b><span>Book chapter, IIP Series, 2026</span></div></div><section class="s" id="about"><h2>About me</h2><div><img class="photo" src="https://souravoza.github.io/photo.jpg" alt="Sourav Oza" onerror="this.remove()"><p>I’m an AI Engineer at AtomSource Motion in Surat, working with Python, large language models and automation. I’m also pursuing an M.Sc. in Artificial Intelligence at Auro University.</p><p>Alongside engineering, I edit videos under the name SRV. <a href="#video">See my video editing work</a>.</p></div></section><section class="s" id="skills"><h2>Skills</h2><div><div class="grid" id="itskills"></div></div></section><div class="rows"><section class="s" id="experience"><h2>Experience</h2><div><div class="grid" id="exp"></div></div></section></div><section class="s" id="projects"><h2>Projects</h2><div><div class="filters" id="filters"></div><div class="grid" id="pj"></div></div></section><section class="s" id="research"><h2>Research</h2><div><article class="c"><h3>Artificial Intelligence Techniques for Water Quality Prediction and Management: A Systematic Review</h3><p>Book chapter with Zeba Saiyed, Dev Patel and Meet Ghoghari. IIP Series, Volume 6, November 2026, pp. 30–40.</p><p><a href="https://www.doi.org/10.58532/nbennurAMLS2B3C4" target="_blank" rel="noopener">Read via DOI</a></p></article>
+</div></section><section class="s" id="awards"><h2>Awards and certificates</h2><div><ul><li>1st Prize, Gandhian Engineering Idea Competition: Smart Pole, a smart shelter (2026)</li><li>Winner, IBM National Hackathon, AURO University (March 2026)</li><li>AI &amp; Machine Learning Advanced Certificate, IBM</li><li>Resume Writing with AI Support Job Simulation, Forage (2026)</li><li>Python Developer Internship Certificate, Auspify Technologies (2026)</li><li>Certificate of Publication, IIP Series (2026)</li><li>Certificate of Appreciation, Industry 4.0, IoT and ML Project (2025–26)</li></ul>
+</div></section><section class="s" id="education"><h2>Education</h2><div><p><b>M.Sc. in Artificial Intelligence</b>, Auro University, in progress</p><p><b>B.Sc. in Information Technology (AI/ML)</b>, Auro University, 2022–2025</p><p>Languages: English and Hindi (fluent), Gujarati (basic speaking)</p>
+</div></section><section class="s" id="activities"><h2>Activities</h2><div><p>Talk Beyond AI national quiz, Auro Pitchers League (FINVERSE 2026), AIU Badminton Competition in Gwalior, Vibrant Gujarat Regional Conference volunteer (appreciation letter from INDEXTB), Yuvamanthan mock simulation, Times of India speaking contest, HR workshop, hackathon volunteer, Yuva Utsav, IPR poster competition and an industrial visit to Vasudhara Dairy.</p>
+</div></section></main>
+
+<main class="w v" id="video" style="border-top:4px solid var(--a)">
+<div class="hero"><div><h1>Video editor and visual storyteller</h1><p>I’m SRV, an independent editor. I cut raw footage into stories people finish watching.</p><p class="links"><a class="btn p" href="https://souravoza.github.io/" target="_blank" rel="noopener">Watch my videos</a><a class="btn" href="#contact">Discuss a video</a></p></div><canvas id="cam" role="img" aria-label="3D model of a film camera. Drag to turn it."></canvas></div>
+<section class="s" id="services"><h2>What I edit</h2><div><div class="grid"><article class="c"><h3>YouTube videos</h3><p>Edits built to hold attention from the opening to the end card.</p></article><article class="c"><h3>Short films</h3><p>Story-led cutting, sound and color for narrative work.</p></article><article class="c"><h3>Promotional videos</h3><p>Videos that present a product, event or idea clearly.</p></article><article class="c"><h3>Corporate videos</h3><p>Clean, consistent edits for companies and teams.</p></article><article class="c"><h3>Mystery and suspense</h3><p>Tension shaped through timing, cuts and sound.</p></article></div><p style="margin-top:28px">I also took part in an e-commerce brand shoot (2024).</p></div></section><section class="s" id="editing"><h2>Editing skills</h2><div><div class="grid" id="vskills"></div></div></section><div class="rows"><section class="s" id="work"><h2>Selected videos</h2><div><div class="grid" id="vids"></div><p style="margin-top:24px"><a class="btn p" href="https://souravoza.github.io/" target="_blank" rel="noopener">Watch on my editing website</a></p></div></section></div><section class="s" id="process"><h2>How I work</h2><div><ol><li>Understand your idea, audience and the look you want.</li><li>Organize the footage and build the story.</li><li>Polish visuals, sound and pacing together with you.</li><li>Deliver the final video in the format you need.</li></ol></div></section></main>
+
+<footer class="w" id="contact"><h2 style="margin-top:0">Let’s work together</h2><p>Get in touch about AI and Python work, or a video you need edited.</p><p style="margin:22px 0"><a class="btn p" href="mailto:srvsachin87@gmail.com">srvsachin87@gmail.com</a><a class="btn" href="tel:+918954278543">+91 89542 78543</a></p><form class="form" id="msg"><select id="mt" aria-label="Topic"><option>AI or Python work</option><option>Video editing project</option></select><input id="mn" required placeholder="Your name" aria-label="Your name"><textarea id="mm" rows="4" required placeholder="Tell me about your project" aria-label="Message"></textarea><button class="btn p">Open in email app</button></form><p><button type="button" id="copy">Copy email address</button></p><button type="button" id="top" hidden>Back to top</button><p class="links"><a href="https://github.com/souravoza" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sourav-oza-443956269/" target="_blank" rel="noopener">LinkedIn</a><a href="https://souravoza.github.io/" target="_blank" rel="noopener">Video website</a></p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+function cards(id,list){document.getElementById(id).innerHTML=list.map(([t,d,s])=>`<article class="c"><h3>${t}</h3><p>${d}</p>${s?`<small>${s}</small>`:""}</article>`).join("")}
+cards("itskills",[
+["Python programming","Writing scripts, applications and automation that process data and connect services.","Python, Git, GitHub, VS Code, Postman"],
+["Machine and deep learning","Training models that learn patterns from data to predict and classify.","Scikit-learn, TensorFlow (basics)"],
+["Generative AI and LLMs","Working with language models and writing prompts that give useful, reliable output.","Transformers, prompt engineering, ChatGPT"],
+["Language and vision","Helping software work with text, speech and images.","NLTK, OpenCV (basics)"],
+["Data analysis","Cleaning data, finding trends and showing them in clear charts and dashboards.","Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel"],
+["Web and notebooks","Building web pages and testing ideas in notebook environments.","HTML, CSS, Jupyter, Colab, Anaconda"]]);
+cards("exp",[
+["AI Engineer","Current role, focused on Python, LLMs and automation.","AtomSource Motion"],
+["Python Developer Intern","Completed the internship with a certificate.","Auspify Technologies, Aug–Sep 2026"],
+["Growth Associate","Joined the team at Claracon AI.","Claracon AI"],
+["AI Engineer (Intern)","Optimized back-end data flow, built data pipelines and dashboards, and helped deploy AI models.","OmniVerse Life Projects"]]);
+cards("pj",[
+["Weather analysis system","Sensors and a microcontroller capture readings, and Python finds patterns.","Python, IoT"],
+["JARVIS voice assistant","Searches the web, fetches news, sets alarms and translates by voice.","Python, speech recognition"],
+["Text summarization","Turns long documents into short summaries.","NLTK, Transformers"],
+["Language detection","Identifies the spoken language in an audio clip.","Machine learning"],
+["Diabetes prediction","Estimates diabetes likelihood from patient data.","Scikit-learn"],
+["Currency converter","Real-time currency lookups on the desktop.","ExchangeRate-API, Tkinter"],
+["Budget tracker","Tracks project spending and financial performance."]]);
+cards("vskills",[
+["Storytelling and cutting","Choosing what to keep, what to cut and when to let a scene breathe."],
+["Pacing","Setting the rhythm so viewers stay interested to the end."],
+["Sound design","Using sound to build mood, and cleaning audio so it’s easy to hear."],
+["Color correction and grading","Fixing exposure and color, then giving the video a consistent look."],
+["Transitions","Moving between scenes smoothly without distracting from the story."],
+["Visual effects and titles","Adding effects, titles and end cards that support the message."]]);
+cards("vids",[
+["Cyber Security Awareness","A short film that makes digital safety easy to follow and remember."],
+["The House That Runs Itself","A creative video that makes smart-home living feel simple."],
+["Mystery of The Hostel Rule","A suspense story shaped through pacing, cuts and sound."]]);
+
+document.querySelectorAll("#itskills small,#pj small").forEach(e=>e.innerHTML=e.textContent.split(", ").map(t=>`<span>${t}</span>`).join(""));
+
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{const t=document.getElementById(a.getAttribute("href").slice(1));if(t){e.preventDefault();t.scrollIntoView()}});
+
+const $=i=>document.getElementById(i);
+const groups={"All":null,"AI and language":[1,2,3],"Data and ML":[0,4],"Apps":[5,6]};
+for(const [name,ids] of Object.entries(groups)){const b=document.createElement("button");b.type="button";b.textContent=name;b.setAttribute("aria-pressed",name==="All");
+b.onclick=()=>{[...$("pj").children].forEach((c,i)=>c.hidden=!!ids&&!ids.includes(i));[...$("filters").children].forEach(x=>x.setAttribute("aria-pressed",x===b))};$("filters").append(b)}
+$("theme").onclick=()=>{const d=document.documentElement,now=d.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");d.dataset.theme=now==="dark"?"light":"dark"};
+$("msg").onsubmit=e=>{e.preventDefault();location.href=`mailto:srvsachin87@gmail.com?subject=${encodeURIComponent($("mt").value+" from "+$("mn").value)}&body=${encodeURIComponent($("mm").value)}`};
+$("copy").onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText("srvsachin87@gmail.com");b.textContent="Email copied"}catch{b.textContent="srvsachin87@gmail.com"}};
+$("top").onclick=()=>scrollTo(0,0);
+const links=[...document.querySelectorAll('header nav a')];
+addEventListener("scroll",()=>{$("top").hidden=scrollY<600;let cur;for(const a of links){const t=document.querySelector(a.getAttribute("href"));if(t.getBoundingClientRect().top<200)cur=a}links.forEach(a=>a.classList.toggle("on",a===cur))},{passive:true});
+
+function model(id,build){
+const cv=document.getElementById(id);
+let r;try{r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){cv.hidden=true;return}
+r.setPixelRatio(Math.min(devicePixelRatio,2));
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100),g=new THREE.Group();
+cam.position.set(0,0,11);s.add(g,new THREE.HemisphereLight(0xffffff,0x223355,.9));
+const l=new THREE.DirectionalLight(0xffffff,.9);l.position.set(4,6,5);s.add(l);
+const add=(geo,col,x=0,y=0,z=0,p=g,glow=0)=>{const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col,metalness:.45,roughness:.35,emissive:col,emissiveIntensity:glow}));m.position.set(x,y,z);p.add(m);return m};
+const tick=build(add,g);
+let down=null,rx=.45,ry=-.6,w=0,h=0;
+cv.onpointerdown=e=>{down=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};
+cv.onpointerup=cv.onpointercancel=()=>down=null;
+cv.onpointermove=e=>{if(!down)return;ry+=(e.clientX-down[0])*.008;rx+=(e.clientY-down[1])*.008;down=[e.clientX,e.clientY]};
+(function f(t){requestAnimationFrame(f);
+if(!cv.clientWidth)return;
+if(w!==cv.clientWidth||h!==cv.clientHeight){w=cv.clientWidth;h=cv.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.position.z=w/h<1?13:11;cam.updateProjectionMatrix()}
+if(!down&&!still){ry+=.004;tick((t||0)/1000)}
+g.rotation.set(rx,ry,0);r.render(s,cam)})()}
+
+const B=(x,y,z)=>new THREE.BoxGeometry(x,y,z),C=(a,b,h)=>new THREE.CylinderGeometry(a,b,h,48);
+model("chip",(add,g)=>{
+add(B(3.6,.35,3.6),0x1b3552);add(B(2.3,.3,2.3),0x8fa6bd,0,.3);add(B(1.4,.15,1.4),0x2fbdf2,0,.53,0,g,.5);
+for(let i=-4;i<=4;i++){const p=i*.36;[[2,p,.55,.14],[-2,p,.55,.14],[p,2,.14,.55],[p,-2,.14,.55]].forEach(([x,z,a,b])=>add(B(a,.12,b),0xd8a84a,x,0,z))}
+const o=new THREE.Group();g.add(o);
+for(let i=0;i<10;i++){const a=i/10*6.283;add(new THREE.SphereGeometry(.16,24,16),0x55c7f3,Math.cos(a)*3,.6+Math.sin(a*3)*.5,Math.sin(a)*3,o,.4)}
+return t=>o.rotation.y=t*.4});
+model("cam",(add,g)=>{
+add(B(3,1.8,1.4),0x26374c);add(B(1.6,.3,1.45),0xe0892f,-.4,-.45);
+[[.62,.7,.7,1.8,0x41546b],[.8,.62,.55,2.4,0x17222f],[.5,.5,.08,2.7,0x58b9e8]].forEach(([a,b,h,x,c])=>add(C(a,b,h),c,x).rotation.z=-Math.PI/2);
+const reels=[[-.95,1.8],[.85,1.65]].map(([x,y],i)=>{const q=new THREE.Group();q.position.set(x,y,0);g.add(q);
+add(C(i?.75:.95,i?.75:.95,.4),0x8796a8,0,0,0,q).rotation.x=Math.PI/2;
+for(let k=0;k<5;k++){const a=k/5*6.283,d=i?.42:.55;add(C(.17,.17,.42),0x17222f,Math.cos(a)*d,Math.sin(a)*d,0,q).rotation.x=Math.PI/2}
+return q});
+add(B(.4,1.1,.4),0x41546b,0,-1.4);add(B(1.8,.2,1.2),0x17222f,0,-2);
+g.scale.setScalar(.9);
+return t=>reels.forEach(q=>q.rotation.z=-t)});
+</script>
+</body>
+</html>
